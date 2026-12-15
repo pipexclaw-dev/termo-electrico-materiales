@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔥 Termo eléctrico · Lista de materiales</title>
+<meta name="description" content="Lista de compra con checks, precios, tiendas y guía para instalar el termo eléctrico Corberó CTMA80H y taponar la calefacción.">
+<style>
+  :root{
+    --bg:#f4f6fb; --card:#ffffff; --ink:#17203a; --muted:#5b6b8c; --line:#e3e9f4;
+    --blue:#2563eb; --cyan:#06b6d4; --orange:#f97316; --red:#dc2626; --green:#16a34a;
+    --amber:#d97706; --radius:18px; --shadow:0 10px 30px rgba(23,32,58,.08);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  a{color:var(--blue);text-decoration:none;font-weight:600}
+  a:hover{text-decoration:underline}
+  header{background:linear-gradient(135deg,#1e3a8a,#2563eb 55%,#06b6d4);color:#fff;padding:44px 20px 70px}
+  .wrap{max-width:980px;margin:0 auto;padding:0 18px}
+  header .kicker{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;opacity:.85;font-weight:700}
+  header h1{margin:.25rem 0 .4rem;font-size:clamp(1.9rem,5vw,3rem);line-height:1.12}
+  header p{margin:0;max-width:680px;opacity:.94}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:.9rem;font-weight:600}
+  main{margin-top:-46px;padding-bottom:110px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+  .stat .num{font-size:2rem;font-weight:800;line-height:1.1}
+  .stat .lbl{color:var(--muted);font-weight:600;font-size:.92rem}
+  .progress{height:12px;background:#e8eef9;border-radius:999px;overflow:hidden;margin-top:12px}
+  .progress>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),#4ade80);transition:width .35s}
+  section{margin-top:26px}
+  h2{font-size:1.45rem;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 14px}
+  .alert{border-radius:var(--radius);padding:18px 20px;border:1px solid}
+  .alert.red{background:#fef2f2;border-color:#fecaca}
+  .alert.amber{background:#fffbeb;border-color:#fde68a}
+  .alert.green{background:#f0fdf4;border-color:#bbf7d0}
+  .alert.blue{background:#eff6ff;border-color:#bfdbfe}
+  .alert h3{margin:0 0 6px}
+  .alert ul{margin:6px 0 0;padding-left:20px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+  .filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer;color:var(--ink)}
+  .filters button.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+  .store{margin-top:20px}
+  .store-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .store-head h3{margin:0;font-size:1.15rem}
+  .store-total{font-weight:800;color:var(--blue)}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;box-shadow:0 4px 14px rgba(23,32,58,.05)}
+  .item.done{opacity:.62}
+  .item.done .name{text-decoration:line-through}
+  .row{display:flex;gap:12px;align-items:flex-start}
+  .row input[type=checkbox]{width:26px;height:26px;accent-color:var(--green);flex:0 0 auto;margin-top:2px;cursor:pointer}
+  .grow{flex:1;min-width:0}
+  .name{font-weight:750}
+  .meta{color:var(--muted);font-size:.92rem}
+  .price{text-align:right;flex:0 0 auto}
+  .price .total{font-weight:800;font-size:1.08rem}
+  .price .unit{color:var(--muted);font-size:.85rem}
+  .badge{display:inline-block;font-size:.75rem;font-weight:800;padding:2px 9px;border-radius:999px;vertical-align:middle;margin-left:6px}
+  .badge.warn{background:#fef3c7;color:#92400e}
+  .badge.ok{background:#dcfce7;color:#166534}
+  .badge.info{background:#dbeafe;color:#1e40af}
+  details{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+  summary{cursor:pointer;font-weight:700;color:var(--blue)}
+  details .body{margin-top:8px;color:#33415e}
+  details .body p{margin:6px 0}
+  .steps{counter-reset:paso;display:grid;gap:12px}
+  .step{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 4px 14px rgba(23,32,58,.05)}
+  .step .n{counter-increment:paso;flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;font-weight:800;display:grid;place-items:center}
+  .step .n::before{content:counter(paso)}
+  .step h3{margin:2px 0 4px;font-size:1.02rem}
+  .step p{margin:0;color:#33415e}
+  .chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:700}
+  .chain span{background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:8px 12px}
+  .chain i{color:var(--muted);font-style:normal}
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+  th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}
+  th{background:#eef3fd}
+  tr:last-child td{border-bottom:none}
+  .tools{display:flex;flex-wrap:wrap;gap:8px}
+  .tools span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-weight:600}
+  .sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 18px;z-index:10}
+  .sticky .inner{max-width:980px;margin:0 auto;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .sticky .big{font-weight:800;font-size:1.15rem}
+  .btn{border:none;border-radius:12px;padding:10px 16px;font-weight:800;cursor:pointer;background:var(--blue);color:#fff}
+  .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  footer{color:var(--muted);text-align:center;padding:26px 18px 40px;font-size:.92rem}
+  @media print{.sticky,.filters{display:none}body{background:#fff}main{margin-top:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">🔥 Proyecto casa · Bilbao</div>
+    <h1>Termo eléctrico:<br>lista de materiales</h1>
+    <p>Todo lo necesario para instalar el <strong>Corberó CTMA80H</strong> (74 L, horizontal, bajo encimera) y taponar la calefacción al retirar la caldera de gas. Marca cada cosa al comprarla: la suma se actualiza sola.</p>
+    <div class="chips">
+      <span class="chip">♨️ 74 L · 1500 W</span>
+      <span class="chip">🔩 Conexiones G1/2″</span>
+      <span class="chip">📏 Tomas a ±150 cm</span>
+      <span class="chip">🧱 Pared de ladrillo</span>
+      <span class="chip">⚖️ Lleno ≈ 101 kg</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <div class="card stat"><div class="num" id="totalGeneral">—</div><div class="lbl">💶 Total de la lista</div></div>
+    <div class="card stat"><div class="num" id="totalComprado">—</div><div class="lbl">✅ Ya comprado</div></div>
+    <div class="card stat"><div class="num" id="totalPendiente">—</div><div class="lbl">🛒 Falta por comprar</div></div>
+    <div class="card stat">
+      <div class="num" id="progresoTxt">0%</div><div class="lbl">📦 Avance de compra</div>
+      <div class="progress"><i id="progresoBarra"></i></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="alert amber">
+      <h3>⚠️ Antes de comprar: 2 medidas por confirmar</h3>
+      <ul>
+        <li><strong>Cobre de calefacción:</strong> se supone Ø22 mm. Rodea el tubo con una tira de papel y mide el perímetro: <strong>69 mm = Ø22</strong> · 57 mm = Ø18 · 47 mm = Ø15.</li>
+        <li><strong>Cobre de agua:</strong> se supone Ø15 mm (perímetro 47 mm). Si es otro diámetro, cambia solo el adaptador.</li>
+        <li>Foto de las tomas y de la válvula que trae el termo para cerrar machos y hembras sin error.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>🛒 Lista de compra</h2>
+    <p class="sub">Precios comprobados el 15/12/2026 en Obramat Galdakao, Leroy Merlin (Bilbondo/Barakaldo) y tu cesta de Amazon. Toca «Ver detalle» en cada artículo para descripción, tienda y enlace.</p>
+    <div class="filters" id="filtros">
+      <button data-f="todas" class="active">Todas</button>
+      <button data-f="Obramat">🏬 Obramat</button>
+      <button data-f="Leroy Merlin">🟢 Leroy Merlin</button>
+      <button data-f="Amazon">📦 Amazon</button>
+      <button data-f="pendientes">⏳ Pendientes</button>
+    </div>
+    <div id="lista"></div>
+  </section>
+
+  <section>
+    <h2>🔎 Revisar si ya lo tienes <span class="badge info">sin precio · no suma</span></h2>
+    <p class="sub">Cosas que pueden hacer falta según lo que haya en casa. Márcalas cuando las tengas localizadas.</p>
+    <div id="extras"></div>
+  </section>
+
+  <section>
+    <div class="alert green">
+      <h3>🧹 Quita de tu cesta de Amazon · ahorras 46,68 €</h3>
+      <ul>
+        <li>❌ Tapones para PVC/multicapa (13,70 €): no sellan sobre cobre.</li>
+        <li>❌ Pack de 25 juntas planas 1/2″ (9,00 €): solo sirven en uniones planas con tuerca; aquí no hacen falta.</li>
+        <li>❌ Muelle para doblar multicapa Ø16 (9,99 €): curvas suaves a mano y listo.</li>
+        <li>❌ Racores multicapa macho 16x1/2″ (13,99 €): para las roscas del termo necesitas hembra, y en Obramat salen más baratos.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>🔗 Cómo se conecta, sin latiguillos</h2>
+    <p class="sub">La misma cadena en fría y en caliente. En la entrada fría se intercalan además la válvula de seguridad que trae el termo y su tubo de descarga a un desagüe.</p>
+    <div class="card">
+      <div class="chain">
+        <span>🟠 Toma de cobre</span><i>→</i><span>Adaptador a rosca 1/2″</span><i>→</i>
+        <span>🚰 Válvula de corte</span><i>→</i><span>Entronque multicapa hembra</span><i>→</i>
+        <span>〰️ Tubo multicapa Ø16</span><i>→</i><span>Entronque multicapa hembra</span><i>→</i>
+        <span>🔥 Termo G1/2″</span>
+      </div>
+      <p style="margin:14px 0 0;color:#33415e">🧯 <strong>Calefacción:</strong> tubo de cobre Ø22 → entronque Sambra 22x3/4″ macho → tapón de latón 3/4″ hembra con hilo sellador. Igual en ida y retorno, sin retirar radiadores.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>🧭 Guía de pasos</h2>
+    <p class="sub">Orden general de trabajo. El gas va aparte y con empresa autorizada, siempre.</p>
+    <div class="steps">
+      <div class="step"><div class="n"></div><div><h3>Confirmar medidas y foto de tomas</h3><p>Perímetro de los tubos de calefacción y de agua, y foto de tomas y válvula incluida. Con eso la lista queda cerrada.</p></div></div>
+      <div class="step"><div class="n"></div><div><h3>Baja del gas con empresa autorizada</h3><p>Al pedir la baja, solicita que incluya corte, taponado y prueba de estanqueidad del tramo interior, con certificado.</p></div></div>
+      <div class="step"><div class="n"></div><div><h3>Comprar por tiendas</h3><p>Obramat Galdakao para racores y válvulas, Leroy Merlin para hilo sellador y manguitos, Amazon para tubo y cortatubos.</p></div></div>
+      <div class="step"><div class="n"></div><div><h3>Montar el termo</h3><p>Bajo la encimera, anclado a ladrillo y apoyado en las bases de refuerzo. Lleno pesa unos 101 kg: nivel y anclajes serios.</p></div></div>
+      <div class="step"><div class="n"></div><div><h3>Conectar fría y caliente en multicapa</h3><p>Cortes rectos, calibrar cada boca Ø16 antes del racor, curvas suaves, tubo apoyado y sin tensión sobre las bocas del termo.</p></div></div>
+      <div class="step"><div class="n"></div><div><h3>Taponar la calefacción</h3><p>Con el circuito vaciado y sin presión: entronque Sambra Ø22 + tapón 3/4″ con hilo sellador en ida y retorno.</p></div></div>
+      <div class="step"><div class="n"></div><div><h3>Llenar, purgar y revisar fugas</h3><p>Abrir la válvula de corte despacio, purgar el aire por un grifo de caliente y revisar cada unión en seco antes de calentar.</p></div></div>
+      <div class="step"><div class="n"></div><div><h3>Electricidad y primer calentamiento</h3><p>Enchufe con tierra de 16 A, sin alargadores. Calentar, comprobar termostato y que la descarga de la válvula de seguridad va al desagüe.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="alert red">
+      <h3>🚨 Advertencias importantes</h3>
+      <ul>
+        <li><strong>Gas:</strong> no cortes tú el tubo de gas, ni siquiera tras la baja. Puede quedar gas residual y la acometida es de la comunidad. Corte y taponado, empresa autorizada con certificado.</li>
+        <li><strong>Peso:</strong> 101 kg lleno. Anclajes a ladrillo macizo y bases de apoyo; nada de colgarlo de pladur.</li>
+        <li><strong>Válvula de seguridad:</strong> nunca tapar ni anular su descarga. Debe poder gotear a un desagüe visible.</li>
+        <li><strong>Hilo sellador:</strong> solo en roscas. Nunca en la oliva de compresión ni en uniones con junta plana.</li>
+        <li><strong>Multicapa:</strong> calibrar cada corte; una boca ovalada daña la junta del racor y fuga.</li>
+        <li><strong>Electricidad:</strong> tierra comprobada, 16 A, sin regletas ni alargadores, lejos de salpicaduras directas.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>🧰 Herramientas</h2>
+    <p class="sub">Ya tienes taladro y llaves. El resto:</p>
+    <div class="tools">
+      <span>✅ Taladro</span><span>✅ Llaves</span><span>✂️ Cortatubos de cobre</span>
+      <span>✂️ Cortatubos multicapa + calibrador</span><span>📐 Nivel</span><span>📏 Cinta métrica</span>
+      <span>🪣 Cubo y trapos</span><span>🧤 Guantes y gafas</span><span>🔦 Linterna</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>💶 Resumen por tienda</h2>
+    <table>
+      <thead><tr><th>Tienda</th><th>Artículos</th><th>Total</th></tr></thead>
+      <tbody id="resumen"></tbody>
+    </table>
+    <p class="sub" style="margin-top:10px">Precios del 15/12/2026, sin envío. En Amazon ya estaban en tu cesta; en Obramat y Leroy Merlin había stock en tienda ese día.</p>
+  </section>
+</main>
+
+<div class="sticky">
+  <div class="inner">
+    <div><span class="big" id="stickyTotal">—</span> <span style="color:var(--muted)" id="stickyPendiente"></span></div>
+    <div>
+      <button class="btn ghost" id="resetBtn">↺ Reiniciar checks</button>
+      <button class="btn" onclick="window.print()">🖨️ Imprimir / PDF</button>
+    </div>
+  </div>
+</div>
+
+<footer>✦ Creado por Muse · agente personal de ENGEL · 15/12/2026<br>Lista provisional hasta confirmar diámetros y foto de tomas.</footer>
+
+<script>
+const ITEMS = [
+  // Obramat Galdakao
+  {id:"entronque-he", tienda:"Obramat", icono:"🔩", nombre:"Entronque multicapa Ø16 x 1/2″ hembra, compresión", cant:4, precio:2.65,
+   url:"https://www.obramat.es/productos/entronque-16mmx1-2-hembra-compresion-multicapa-10436426.html",
+   desc:"El racor clave del montaje sin latiguillos: enrosca sobre las roscas macho G1/2″ del termo y sobre los adaptadores de las tomas. Van 2 en el lado termo y 2 en el lado tomas. Sustituye a los racores macho de tu cesta de Amazon.",
+   donde:"Obramat Galdakao · 75 en stock el 15/12/2026"},
+  {id:"sambra-15", tienda:"Obramat", icono:"🟠", nombre:"Entronque Sambra cobre Ø15 x 1/2″ macho", cant:2, precio:1.70, badge:["warn","Confirmar Ø15"],
+   url:"https://www.obramat.es/productos/entronque-rosca-15mmx1-2-macho-tipo-sambra-10541692.html",
+   desc:"Adapta la toma de cobre de agua (fría y caliente) a rosca macho 1/2″ sin soldar, por compresión bicono. Si tu cobre de agua no es Ø15, se cambia por el de su diámetro.",
+   donde:"Obramat Galdakao · 44 en stock el 15/12/2026"},
+  {id:"valvula-corte", tienda:"Obramat", icono:"🚰", nombre:"Válvula de esfera mariposa 1/2″ macho-hembra PN-30", cant:2, precio:3.95,
+   url:"https://www.obramat.es/productos/valvula-esfera-mariposa-pn-30-1-2-m-h-10924256.html",
+   desc:"Corte de agua del termo: una en la entrada fría (imprescindible) y otra en la salida caliente (recomendable). La válvula antirretorno no corta el agua; sin esto, cualquier fuga obliga a cerrar toda la casa.",
+   donde:"Obramat Galdakao · 87 en stock el 15/12/2026"},
+  {id:"sambra-22", tienda:"Obramat", icono:"🧯", nombre:"Entronque Sambra cobre Ø22 x 3/4″ macho", cant:2, precio:2.55, badge:["warn","Confirmar Ø22"],
+   url:"https://www.obramat.es/productos/entronque-rosca-22mmx3-4-macho-tipo-sambra-10541713.html",
+   desc:"Para taponar ida y retorno de calefacción sin soldar: compresión bicono sobre el cobre Ø22 y salida a rosca macho 3/4″, que se cierra con el tapón siguiente. No apareció tapón ciego de compresión Ø22 en Obramat ni Leroy Merlin; esta pareja es la solución.",
+   donde:"Obramat Galdakao · 26 en stock el 15/12/2026"},
+  {id:"tapon-34", tienda:"Obramat", icono:"🔒", nombre:"Tapón de latón 3/4″ hembra para roscar", cant:2, precio:1.10,
+   url:"https://www.obramat.es/productos/tapon-laton-3-4-hembra-roscar-10369485.html",
+   desc:"Cierra el entronque Sambra Ø22 de la calefacción, con hilo sellador en la rosca. Uno por tubo: ida y retorno.",
+   donde:"Obramat Galdakao · 78 en stock el 15/12/2026"},
+  // Leroy Merlin
+  {id:"dielectrico", tienda:"Leroy Merlin", icono:"⚡", nombre:"Manguito antielectrólisis 1/2″ macho-hembra", cant:2, precio:2.99,
+   url:"https://www.leroymerlin.es/productos/manguito-antielectrolisis-1-2-m-h-84907771.html",
+   desc:"Aísla galvánicamente el termo de los racores de latón y protege contra corrosión electrolítica. Uno en entrada y otro en salida; muchos fabricantes lo exigen para la garantía.",
+   donde:"Leroy Merlin Compact Bilbondo · en stock el 15/12/2026"},
+  {id:"hilo", tienda:"Leroy Merlin", icono:"🧵", nombre:"Hilo sellador Tangit Unilock 80 m", cant:1, precio:8.30,
+   url:"https://www.leroymerlin.es/productos/bote-de-hilo-teflon-4-6mm-tangit-unilock-sellador-universal-80-m-19813045.html",
+   desc:"Sellador de roscas tipo hilo: más fácil que el teflón y permite reajustar un poco la rosca sin que fugue. Solo en roscas, nunca en la oliva de compresión. El Loctite 55 exacto salía a 21,99 € en marketplace; este es el equivalente sensato.",
+   donde:"Leroy Merlin Compact Bilbondo · 31 en stock el 15/12/2026"},
+  // Amazon (ya en tu cesta)
+  {id:"tubo", tienda:"Amazon", icono:"〰️", nombre:"Rollo de tubo multicapa Ø16 mm · 10 m", cant:1, precio:16.49,
+   url:"https://www.amazon.es/s?k=rollo+tubo+multicapa+16+mm+10+m",
+   desc:"Para los dos tramos de ±150 cm te sobra con 10 m, curvas y margen incluidos. El rollo de 25 m de Leroy Merlin (22,10 €) sale mejor por metro, pero pagarías más en total por tubo que no necesitas.",
+   donde:"Amazon · ya estaba en tu cesta a 16,49 €"},
+  {id:"corta-multicapa", tienda:"Amazon", icono:"✂️", nombre:"Cortatubos multicapa + calibrador 16/20/26 mm", cant:1, precio:12.55,
+   url:"https://www.amazon.es/s?k=TNSLAND+cortatubos+multicapa+calibrador+16+20+26",
+   desc:"Corte recto del multicapa y calibrador imprescindible: redondea la boca y quita la rebaba para no dañar la junta del racor.",
+   donde:"Amazon · ya estaba en tu cesta a 12,55 €"},
+  {id:"corta-cobre", tienda:"Amazon", icono:"✂️", nombre:"Cortatubos de cobre Ø3-22 mm (BGS 3399)", cant:1, precio:7.87,
+   url:"https://www.amazon.es/s?k=BGS+3399+cortatubos+3+22+mm",
+   desc:"Para cortar el cobre de calefacción y de agua. Cubre hasta Ø22; si algún tubo resultara mayor, haría falta el modelo hasta 30 mm. En Leroy Merlin el equivalente salía a 10,29 €.",
+   donde:"Amazon · ya estaba en tu cesta a 7,87 €"},
+];
+
+const EXTRAS = [
+  {id:"anclajes", icono:"🧱", nombre:"Anclajes / pernos de expansión para ladrillo", desc:"Si los que trae el termo no te convencen. El conjunto lleno pesa unos 101 kg, con las bases de apoyo como refuerzo.", donde:"Obramat / Leroy Merlin", url:"https://www.obramat.es/search?q=perno+expansion+termo"},
+  {id:"descarga", icono:"💧", nombre:"Tubo de descarga de la válvula de seguridad", desc:"De la válvula que trae el termo a un desagüe visible. Nunca tapar esa salida.", donde:"Obramat / Leroy Merlin", url:"https://www.obramat.es/search?q=tubo+descarga+valvula+seguridad+termo"},
+  {id:"coquilla", icono:"🧣", nombre:"Coquilla aislante y grapas para el multicapa", desc:"Aislamiento del tramo caliente y sujeción del tubo para que no transmita tensión a las bocas del termo.", donde:"Obramat / Leroy Merlin", url:"https://www.obramat.es/search?q=coquilla+aislante+tubo+16"},
+  {id:"nivel", icono:"📐", nombre:"Nivel, cinta métrica, cubo y trapos", desc:"Para montar el termo nivelado y recoger el agua al vaciar circuitos.", donde:"En casa / Obramat", url:"https://www.obramat.es/search?q=nivel+burbuja"},
+  {id:"lija", icono:"🪥", nombre:"Lija fina o estropajo para limpiar el cobre", desc:"La oliva de compresión sella sobre cobre limpio y sin rebabas.", donde:"Obramat / Leroy Merlin", url:"https://www.obramat.es/search?q=lija+fontaneria+cobre"},
+];
+
+const eur = n => n.toLocaleString("es-ES",{style:"currency",currency:"EUR"});
+const store = JSON.parse(localStorage.getItem("termo-checks") || "{}");
+let filtro = "todas";
+
+function itemHTML(it, esExtra){
+  const done = !!store[it.id];
+  const badge = it.badge ? `<span class="badge ${it.badge[0]}">${it.badge[1]}</span>` : "";
+  const precio = esExtra
+    ? `<div class="price"><div class="unit">sin precio</div></div>`
+    : `<div class="price"><div class="total">${eur(it.cant*it.precio)}</div><div class="unit">${it.cant} × ${eur(it.precio)}</div></div>`;
+  return `<article class="item ${done?"done":""}" data-tienda="${it.tienda||""}" data-id="${it.id}">
+    <div class="row">
+      <input type="checkbox" data-check="${it.id}" ${done?"checked":""} aria-label="Marcar comprado: ${it.nombre}">
+      <div class="grow">
+        <div class="name">${it.icono} ${it.nombre}${badge}</div>
+        <div class="meta">${esExtra ? it.donde : it.tienda + " · cantidad " + it.cant}</div>
+        <details>
+          <summary>Ver detalle, tienda y enlace</summary>
+          <div class="body">
+            <p>${it.desc}</p>
+            <p>🏪 <strong>Dónde:</strong> ${it.donde}</p>
+            <p>🔗 <a href="${it.url}" target="_blank" rel="noopener">Abrir producto en la tienda</a></p>
+          </div>
+        </details>
+      </div>
+      ${precio}
+    </div>
+  </article>`;
+}
+
+function render(){
+  const tiendas = ["Obramat","Leroy Merlin","Amazon"];
+  const iconos = {"Obramat":"🏬","Leroy Merlin":"🟢","Amazon":"📦"};
+  let html = "";
+  for(const t of tiendas){
+    const items = ITEMS.filter(i => i.tienda === t)
+      .filter(i => filtro==="todas" || filtro===t || (filtro==="pendientes" && !store[i.id]));
+    if(!items.length) continue;
+    const subtotal = ITEMS.filter(i=>i.tienda===t).reduce((s,i)=>s+i.cant*i.precio,0);
+    html += `<div class="store"><div class="store-head"><h3>${iconos[t]} ${t}</h3><span class="store-total">${eur(subtotal)}</span></div>`
+      + items.map(i=>itemHTML(i,false)).join("") + `</div>`;
+  }
+  document.getElementById("lista").innerHTML = html || `<div class="card">🎉 Nada pendiente por aquí.</div>`;
+  document.getElementById("extras").innerHTML = EXTRAS.map(i=>itemHTML(i,true)).join("");
+
+  const total = ITEMS.reduce((s,i)=>s+i.cant*i.precio,0);
+  const comprado = ITEMS.filter(i=>store[i.id]).reduce((s,i)=>s+i.cant*i.precio,0);
+  const pct = total ? Math.round(comprado/total*100) : 0;
+  document.getElementById("totalGeneral").textContent = eur(total);
+  document.getElementById("totalComprado").textContent = eur(comprado);
+  document.getElementById("totalPendiente").textContent = eur(total-comprado);
+  document.getElementById("progresoTxt").textContent = pct + "%";
+  document.getElementById("progresoBarra").style.width = pct + "%";
+  document.getElementById("stickyTotal").textContent = "💶 " + eur(total);
+  document.getElementById("stickyPendiente").textContent = "· faltan " + eur(total-comprado) + " por comprar";
+
+  document.getElementById("resumen").innerHTML = tiendas.map(t=>{
+    const items = ITEMS.filter(i=>i.tienda===t);
+    const subtotal = items.reduce((s,i)=>s+i.cant*i.precio,0);
+    return `<tr><td>${iconos[t]} <strong>${t}</strong></td><td>${items.reduce((s,i)=>s+i.cant,0)} uds.</td><td><strong>${eur(subtotal)}</strong></td></tr>`;
+  }).join("") + `<tr><td colspan="2"><strong>Total general</strong></td><td><strong>${eur(total)}</strong></td></tr>`;
+
+  document.querySelectorAll("[data-check]").forEach(cb=>{
+    cb.addEventListener("change", e=>{
+      store[e.target.dataset.check] = e.target.checked;
+      localStorage.setItem("termo-checks", JSON.stringify(store));
+      render();
+    });
+  });
+}
+
+document.getElementById("filtros").addEventListener("click", e=>{
+  const b = e.target.closest("button"); if(!b) return;
+  filtro = b.dataset.f;
+  document.querySelectorAll("#filtros button").forEach(x=>x.classList.toggle("active", x===b));
+  render();
+});
+document.getElementById("resetBtn").addEventListener("click", ()=>{
+  Object.keys(store).forEach(k=>delete store[k]);
+  localStorage.removeItem("termo-checks");
+  render();
+});
+render();
+</script>
+</body>
+</html>
