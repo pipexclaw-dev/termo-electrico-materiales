@@ -179,7 +179,7 @@
       <div class="step"><div class="n"></div><div><h3>Confirmar medidas y foto de tomas</h3><p>Perímetro de los tubos de calefacción y de agua, y foto de tomas y válvula incluida. Con eso la lista queda cerrada.</p></div></div>
       <div class="step"><div class="n"></div><div><h3>Baja del gas con empresa autorizada</h3><p>Al pedir la baja, solicita que incluya corte, taponado y prueba de estanqueidad del tramo interior, con certificado.</p></div></div>
       <div class="step"><div class="n"></div><div><h3>Comprar por tiendas</h3><p>Obramat Galdakao para racores y válvulas, Leroy Merlin para hilo sellador y manguitos, Amazon para tubo y cortatubos.</p></div></div>
-      <div class="step"><div class="n"></div><div><h3>Montar el termo</h3><p>Bajo la encimera, anclado a ladrillo y apoyado en las bases de refuerzo. Lleno pesa unos 101 kg: nivel y anclajes serios.</p></div></div>
+      <div class="step"><div class="n"></div><div><h3>Montar el termo</h3><p>Bajo la encimera, con el peso al suelo: 2 plots regulables nivelados y una tabla/cuna sobre ellos que abrace el cilindro sin punto de carga. El tabique de 7 cm de ladrillo hueco solo estabiliza, con taco químico y tamiz. Lleno pesa unos 101 kg.</p></div></div>
       <div class="step"><div class="n"></div><div><h3>Conectar fría y caliente en multicapa</h3><p>Cortes rectos, calibrar cada boca Ø16 antes del racor, curvas suaves, tubo apoyado y sin tensión sobre las bocas del termo.</p></div></div>
       <div class="step"><div class="n"></div><div><h3>Taponar la calefacción</h3><p>Con el circuito vaciado y sin presión: entronque Sambra Ø22 + tapón 3/4″ con hilo sellador en ida y retorno.</p></div></div>
       <div class="step"><div class="n"></div><div><h3>Llenar, purgar y revisar fugas</h3><p>Abrir la válvula de corte despacio, purgar el aire por un grifo de caliente y revisar cada unión en seco antes de calentar.</p></div></div>
@@ -192,7 +192,7 @@
       <h3>🚨 Advertencias importantes</h3>
       <ul>
         <li><strong>Gas:</strong> no cortes tú el tubo de gas, ni siquiera tras la baja. Puede quedar gas residual y la acometida es de la comunidad. Corte y taponado, empresa autorizada con certificado.</li>
-        <li><strong>Peso:</strong> 101 kg lleno. Anclajes a ladrillo macizo y bases de apoyo; nada de colgarlo de pladur.</li>
+        <li><strong>Peso y tabique:</strong> 101 kg lleno y tabique de solo 7 cm de ladrillo hueco. El peso debe ir al suelo con los plots y una cuna/tabla que reparta el apoyo del cilindro; la pared, solo como estabilización con taco químico y tamiz, nunca como soporte principal.</li>
         <li><strong>Válvula de seguridad:</strong> nunca tapar ni anular su descarga. Debe poder gotear a un desagüe visible.</li>
         <li><strong>Hilo sellador:</strong> solo en roscas. Nunca en la oliva de compresión ni en uniones con junta plana.</li>
         <li><strong>Multicapa:</strong> calibrar cada corte; una boca ovalada daña la junta del racor y fuga.</li>
@@ -281,6 +281,8 @@ const ITEMS = [
 ];
 
 const EXTRAS = [
+  {id:"plots", icono:"🦶", nombre:"2 plots regulables TBR 260-365 mm (ya comprados)", desc:"Pedestales de polipropileno para suelo elevado. La carga de 1000 kg es a compresión centrada con superficie plana encima: bajo un cilindro hace falta tabla/cuna que reparta el apoyo y evite que ruede. Altura 260-365 mm + termo de 450 mm = 710-815 mm de coronación: comprueba el hueco bajo encimera.", donde:"Leroy Merlin · 5,39 €/ud", url:"https://www.leroymerlin.es/productos/plot-regulable-tbr-260365-260-365-mm-87494730.html"},
+  {id:"quimico", icono:"🧪", nombre:"Kit taco químico poliéster 300 ml con tamices (ya comprado)", desc:"Incluye cartucho, 2 mezcladores, 4 tamices y 4 varillas. En ladrillo hueco el tamiz es obligatorio: sin él la resina se pierde en las cámaras. Peso orientativo en hueco: 125 kg según ficha. Aun así, en tabique de 7 cm úsalo para estabilizar, no para colgar los 101 kg. Taladrar sin percusión y respetar el curado del cartucho.", donde:"Leroy Merlin · 14,21 €", url:"https://www.leroymerlin.es/productos/kit-taco-quimico-con-resina-de-poliester-de-300ml-16853753.html"},
   {id:"anclajes", icono:"🧱", nombre:"Anclajes / pernos de expansión para ladrillo", desc:"Si los que trae el termo no te convencen. El conjunto lleno pesa unos 101 kg, con las bases de apoyo como refuerzo.", donde:"Obramat / Leroy Merlin", url:"https://www.obramat.es/search?q=perno+expansion+termo"},
   {id:"descarga", icono:"💧", nombre:"Tubo de descarga de la válvula de seguridad", desc:"De la válvula que trae el termo a un desagüe visible. Nunca tapar esa salida.", donde:"Obramat / Leroy Merlin", url:"https://www.obramat.es/search?q=tubo+descarga+valvula+seguridad+termo"},
   {id:"coquilla", icono:"🧣", nombre:"Coquilla aislante y grapas para el multicapa", desc:"Aislamiento del tramo caliente y sujeción del tubo para que no transmita tensión a las bocas del termo.", donde:"Obramat / Leroy Merlin", url:"https://www.obramat.es/search?q=coquilla+aislante+tubo+16"},
